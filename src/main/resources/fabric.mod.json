@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "sounvisuals",
+  "version": "${version}",
+  "name": "Soun Visuals",
+  "description": "Лёгкие красно-чёрные визуалы для слабых ПК. Только клиент.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.soun.visuals.SounVisuals"] },
+  "mixins": ["sounvisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
